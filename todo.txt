@@ -2,4 +2,4 @@
 [hoch] SE-Übung abgeben
 [mittel] Wäsche waschen
 [niedrig] Motorrad zum Service bringen
-[mittel] Git-Übung präsentieren
+[mittel] Git-Übung präsentierenFEHLER: diese Zeile gehört hier nicht hin
