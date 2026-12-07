@@ -4,3 +4,4 @@
 [niedrig] Motorrad zum Service bringen
 [mittel] Git-Übung präsentieren
 [niedrig] Über GitHub ergänzt
+[hoch] Push testen
