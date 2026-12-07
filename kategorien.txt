@@ -1,1 +1,2 @@
 Kategorien: Uni, Haushalt, Freizeit
+Standardkategorie: Uni
