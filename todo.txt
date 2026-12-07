@@ -1,5 +1,5 @@
 [hoch] Einkaufen gehen
 [hoch] SE-Übung abgeben
 [mittel] Wäsche waschen
-Motorrad zum Service bringen
-Git-Übung präsentieren
+[niedrig] Motorrad zum Service bringen
+[mittel] Git-Übung präsentieren
