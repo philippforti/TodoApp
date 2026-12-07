@@ -1,3 +1,5 @@
 Einkaufen gehen
 SE-Übung abgeben
 Wäsche waschen
+Motorrad zum Service bringen
+Git-Übung präsentieren
